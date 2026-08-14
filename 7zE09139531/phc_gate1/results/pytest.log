@@ -1,0 +1,11 @@
+........................................................................ [ 34%]
+........................................................................ [ 69%]
+..............................................................           [100%]
+=============================== warnings summary ===============================
+tests/test_forward_parity.py::test_A0_equals_Q1_function[tps-3-2]
+  /home/user/phc_gate1/tests/test_forward_parity.py:31: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+    return float((a - b).norm() / (d if d > 0 else 1.0))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+206 passed, 1 warning in 5.24s

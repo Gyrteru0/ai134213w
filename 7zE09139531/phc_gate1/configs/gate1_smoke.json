@@ -1,0 +1,21 @@
+{
+  "run_name": "gate1_smoke",
+  "n": 3,
+  "A": 3,
+  "kernel": "gaussian",
+  "dtype": "float64",
+  "backend": "R2",
+  "iters": 6,
+  "direct_ridge": 1e-8,
+  "lm_damping_alpha": 0.1,
+  "model_regularization_lambda": 0.0,
+  "affine_metric_eta": 1.0,
+  "n_train": 400,
+  "n_val": 200,
+  "n_test": 400,
+  "targets": ["affine", "smooth_additive", "interaction"],
+  "geometries": ["one_shell", "multishell_fixed"],
+  "parameterizations": ["A0", "QW"],
+  "solvers": ["direct", "trust_lm"],
+  "seeds": [0]
+}

@@ -1,0 +1,47 @@
+{
+  "run_name": "gate1_full_tps",
+  "n": 5,
+  "A": 4,
+  "kernel": "tps",
+  "dtype": "float64",
+  "backend": "R2",
+  "iters": 8,
+  "direct_ridge": 1e-08,
+  "lm_damping_alpha": 0.1,
+  "model_regularization_lambda": 0.0,
+  "affine_metric_eta": 1.0,
+  "n_train": 5000,
+  "n_val": 1000,
+  "n_test": 5000,
+  "targets": [
+    "affine",
+    "smooth_additive",
+    "interaction",
+    "rotated_ridge",
+    "multiscale",
+    "negative_control"
+  ],
+  "geometries": [
+    "one_shell",
+    "multishell_fixed",
+    "multishell_condopt"
+  ],
+  "parameterizations": [
+    "A0",
+    "Q1",
+    "Q2",
+    "QW"
+  ],
+  "solvers": [
+    "direct",
+    "fixed_gn",
+    "trust_lm"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}
